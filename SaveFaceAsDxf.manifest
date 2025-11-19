@@ -1,0 +1,15 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"addin",
+	"id":	"868bb3fb-5c03-4482-9070-166b2070f389",
+	"name":	"Save Face as DXF",
+	"author":	"RPC Labs",
+	"description":	"Right-click on a face to save it as a DXF file.",
+	"version":	"1.0.0",
+	"runOnStartup":	true,
+	"supportedOS":	"windows|mac",
+	"developerTools":	false,
+	"pythonVersion": "3.7-3.11",
+	"dependencies":	[],
+	"apiversion":	1
+}
